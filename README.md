@@ -1,42 +1,51 @@
-# projetos-pessoais
+<h1 align="center">
+  Erik Dev | Portfólio Pessoal 🚀
+</h1>
 
-This template should help get you started developing with Vue 3 in Vite.
+<p align="center">
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" />
+</p>
 
-## Recommended IDE Setup
+<p align="center">
+  Landing page desenvolvida para apresentar meus projetos de software e atuar como meu hub digital. O design utiliza um tema dark com acentos em neon (estilo cyberpunk/high-tech), focado em performance e conversão.
+</p>
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+<p align="center">
+  🔗 <strong><a href="<LINK_DA_VERCEL_AQUI>">Acessar Portfólio Online</a></strong>
+</p>
 
-## Recommended Browser Setup
+---
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 🛠️ Tecnologias Utilizadas
 
-## Type Support for `.vue` Imports in TS
+Este projeto foi construído utilizando as ferramentas mais modernas do ecossistema JavaScript/Frontend:
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+- **[Vue 3](https://vuejs.org/)**: Framework progressivo, utilizando a Composition API (`<script setup>`).
+- **[TypeScript](https://www.typescriptlang.org/)**: Tipagem estática para maior segurança e previsibilidade do código.
+- **[Tailwind CSS](https://tailwindcss.com/)**: Estilização utilitária para criação rápida do design system, incluindo os efeitos neon (`drop-shadow` e `blur`).
+- **[Vite](https://vitejs.dev/)**: Bundler ultrarrápido para ambiente de desenvolvimento e build de produção.
+- **[@vueuse/motion](https://motion.vueuse.org/)**: Biblioteca para animações fluidas e baseadas em scroll.
 
-## Customize configuration
+## 💻 Projetos em Destaque
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+O portfólio destaca os principais SaaS e automações que desenvolvo e gerencio:
 
-## Project Setup
+1. **CardápioPró Delivery (SaaS)**: Plataforma multi-tenant para gestão de cardápios e delivery. Arquitetura serverless com Vue 3, Firebase, Pinia e integração Stripe.
+2. **Jarvis (Motor de Marketing)**: Robô autônomo operando 24/7 no Threads. Utiliza Puppeteer, Node.js e IA Generativa (Gemini) para aquisição de tráfego qualificado.
 
-```sh
-npm install
-```
+## 🚀 Como rodar o projeto localmente
 
-### Compile and Hot-Reload for Development
+Siga os passos abaixo para rodar o portfólio na sua máquina:
 
-```sh
-npm run dev
-```
+### Pré-requisitos
+- [Node.js](https://nodejs.org/) (versão 18+ recomendada)
+- Git instalado
 
-### Type-Check, Compile and Minify for Production
+### Instalação
 
-```sh
-npm run build
-```
+1. Clone o repositório:
+```bash
+git clone [https://github.com/erikborges013/projetos-pessoais.git](https://github.com/erikborges013/projetos-pessoais.git)
